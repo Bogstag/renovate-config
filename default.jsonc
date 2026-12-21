@@ -3,11 +3,22 @@
   "extends": [
     "config:recommended",
     "config:best-practices",
+    
     "schedule:monthly",
-    "schedule:automergeEarlyMondays",
+    
+    ":automergeStableNonMajor",
     ":automergeBranch",
     ":automergeRequireAllStatusChecks",
+    
     ":assignAndReview(Bogstag)",
-    ":label(Bot)"
-  ]
+    ":label(Bot)",
+    
+    "group:vite",
+    "group:vitePlus",
+    "group:recommended",
+    
+    "replacements:all",
+    "workarounds:all"
+  ],
+  "automergeStrategy": "squash"
 }
