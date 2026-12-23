@@ -1,24 +1,24 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-inherited-schema.json",
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
     "config:best-practices",
-    
+
     "schedule:monthly",
-    
+
     ":automergeStableNonMajor",
     ":automergeBranch",
     ":automergeRequireAllStatusChecks",
-    
+
     ":assignAndReview(Bogstag)",
     ":label(Bot)",
-    
+
     "group:vite",
     "group:vitePlus",
     "group:recommended",
-    
+
     "replacements:all",
     "workarounds:all"
   ],
-  "automergeStrategy": "squash"
+  "automergeStrategy": "squash",
+  "minimumReleaseAge": "20 days"
 }
