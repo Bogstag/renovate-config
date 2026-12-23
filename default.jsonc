@@ -5,16 +5,16 @@
 
     "schedule:monthly",
 
-    ":automergeStableNonMajor",
+    ":automergeAll",
     ":automergeBranch",
-    ":automergeRequireAllStatusChecks",
 
     ":assignAndReview(Bogstag)",
     ":label(Bot)",
 
+    "group:recommended",
+    "group:nodeJsWithTypes",
     "group:vite",
     "group:vitePlus",
-    "group:recommended",
 
     "replacements:all",
     "workarounds:all"
