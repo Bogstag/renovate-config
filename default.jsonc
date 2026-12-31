@@ -20,5 +20,5 @@
     "workarounds:all"
   ],
   "automergeStrategy": "squash",
-  "minimumReleaseAge": "20 days"
+  "minimumReleaseAge": "6 days"
 }
